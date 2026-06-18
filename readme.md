@@ -22,9 +22,11 @@ A simple and responsive calculator built using **HTML**, **CSS**, and **JavaScri
 - JavaScript (ES6)
 
 ## 📂 Project Structure
+```
 calc/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
+```
